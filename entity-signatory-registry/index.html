@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entity Authorised Signatory Lookup - India</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Gov Banner -->
+<div class="gov-banner">A Digital India Initiative | Ministry of Electronics and Information Technology</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="header-inner">
+    <div class="logo-area">
+      <div class="logo-area emblem" style="font-size:24px">🏛️</div>
+      <h1>Entity Authorised Signatory Lookup<small>Find who in your company is authorised for what</small></h1>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-primary btn-sm">+ Register Entity</button>
+    </div>
+  </div>
+</header>
+
+<!-- Navigation Tabs -->
+<nav class="nav-tabs">
+  <div class="nav-tabs-inner">
+    <button class="nav-tab active" data-tab="mission">🎯 Mission & Overview</button>
+    <button class="nav-tab" data-tab="lookup">🔍 Public Lookup</button>
+    <button class="nav-tab" data-tab="register">📝 Register Entity</button>
+    <button class="nav-tab" data-tab="manage">⚙️ Manage Signatories</button>
+    <button class="nav-tab" data-tab="decisions">🤔 Design Decisions</button>
+    <button class="nav-tab" data-tab="demo">📱 Demo Flows</button>
+    <button class="nav-tab" data-tab="integration">🔗 Integration & API</button>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<div class="main-content">
+
+<!-- MISSION & OVERVIEW TAB -->
+<div id="tab-mission" class="tab-panel active">
+  <div class="hero">
+    <h1>Transform Entity Authorization into a Digital Certainty</h1>
+    <p>Every entity in India performs critical digital actions—from payments to account opening to legal agreements. Yet <strong>who has authority for what remains a black box</strong>. This registry makes it transparent, verifiable, and actionable.</p>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-number"><span class="counter-animate" data-target="28000">0</span>+</div>
+        <div class="stat-label">Entities Registered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span class="counter-animate" data-target="85000">0</span>+</div>
+        <div class="stat-label">Signatories Verified</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span class="counter-animate" data-target="450">0</span>M+</div>
+        <div class="stat-label">Transactions Verified</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><h2>The Problem We're Solving</h2></div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#fed7d7;color:var(--accent)">❌</div>
+        <h3>Black Box Authorization</h3>
+        <p>Banks, regulators, and partners have no unified way to verify who inside an entity is authorised to do what.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#fefcbf;color:var(--warning)">⚠️</div>
+        <h3>Paper-Based Processes</h3>
+        <p>Companies still rely on board resolutions, email chains, and manual verifications—slowing every transaction.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#c6f6d5;color:var(--success)">🔓</div>
+        <h3>Fraud & Impersonation Risk</h3>
+        <p>Without verified authority proof, digital fraud and unauthorised transactions are rampant.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><h2>Our Solution</h2></div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#ebf4ff;color:var(--primary)">🔐</div>
+        <h3>Verified Entity Registry</h3>
+        <p>Self-registered entities verified through Entity Locker documents (PAN, CIN, MCA, Udyam) + Aadhaar eKYC of signatories.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#ebf4ff;color:var(--primary)">📊</div>
+        <h3>Role-to-Function Mapping</h3>
+        <p>Define which roles (CEO, CFO, Head of Legal) can perform specific functions (payment auth, account opening, signing agreements).</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#ebf4ff;color:var(--primary)">💰</div>
+        <h3>Financial Limits & Risk Tiers</h3>
+        <p>Set per-role financial limits. Define small-value vs. high-value transaction thresholds with different auth levels.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#ebf4ff;color:var(--primary)">🔗</div>
+        <h3>Seamless Integration</h3>
+        <p>Banks, fintechs, and enterprises query this registry via API to verify authority before processing any transaction.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#ebf4ff;color:var(--primary)">🏛️</div>
+        <h3>Entity Locker Integration</h3>
+        <p>Fetch verified documents directly via OAuth 2.0 + PKCE. Ready to be adopted by Entity Locker ecosystem.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#ebf4ff;color:var(--primary)">🔬</div>
+        <h3>India-Specific Design</h3>
+        <p>Built for India's diversity: sole proprietors, partnerships, LLPs, companies, MSMEs with differing governance models.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><h2>Real-World Use Cases</h2></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div style="border-left:4px solid var(--primary);padding:16px;background:var(--primary-lighter);border-radius:8px">
+        <h4 style="color:var(--primary);margin-bottom:8px">🏦 Bank Opens New Account</h4>
+        <p style="font-size:13px;color:var(--gray-600)">Customer says MD can open account. Bank queries registry, confirms via Aadhaar eKYC + Entity Locker docs. Account opens in minutes, not weeks.</p>
+      </div>
+      <div style="border-left:4px solid var(--primary);padding:16px;background:var(--primary-lighter);border-radius:8px">
+        <h4 style="color:var(--primary);margin-bottom:8px">💳 UPI Payment Authentication</h4>
+        <p style="font-size:13px;color:var(--gray-600)">Fintech processes payment request from CFO. Queries registry: is CFO authorised? Up to what limit? Adds authentication layer instantly.</p>
+      </div>
+      <div style="border-left:4px solid var(--primary);padding:16px;background:var(--primary-lighter);border-radius:8px">
+        <h4 style="color:var(--primary);margin-bottom:8px">📋 Legal Undertaking Signing</h4>
+        <p style="font-size:13px;color:var(--gray-600)">Regulator requires undertaking signed by authorized person. Company shows registry proof. No need for notarised board resolutions.</p>
+      </div>
+      <div style="border-left:4px solid var(--primary);padding:16px;background:var(--primary-lighter);border-radius:8px">
+        <h4 style="color:var(--primary);margin-bottom:8px">🤝 B2B Vendor Approvals</h4>
+        <p style="font-size:13px;color:var(--gray-600)">Large buyer requires vendor approval from authorized person. Vendor submits registry proof. Speeds up onboarding 10x.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><h2>Created By Centre for Digital Public Infrastructure</h2></div>
+    <div style="display:flex;align-items:center;gap:20px;padding:20px;background:var(--gray-50);border-radius:8px">
+      <div style="font-size:48px">🏛️</div>
+      <div>
+        <h3 style="color:var(--primary);margin-bottom:4px">Centre for Digital Public Infrastructure (CDPI)</h3>
+        <p style="font-size:14px;color:var(--gray-600);margin-bottom:8px">Building digital infrastructure for India as a pro bono ecosystem effort</p>
+        <p style="font-size:13px;color:var(--gray-500)"><a href="https://cdpi.dev" style="color:var(--primary);text-decoration:none">cdpi.dev</a> | Open source • Community-driven • Non-proprietary</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PUBLIC LOOKUP TAB -->
+<div id="tab-lookup" class="tab-panel">
+  <div class="card">
+    <div class="card-header"><h2>🔍 Search the Entity Signatory Registry</h2></div>
+    <div class="form-group">
+      <label>Search by Entity ID, PAN, CIN, Udyam, or Company Name</label>
+      <div style="display:flex;gap:8px">
+        <input type="text" id="lookup-entity-id" class="form-control" placeholder="e.g., ENT-2024-00142, AAACT2727Q, L22210MH1995PLC084781" style="flex:1">
+        <button class="btn btn-primary" onclick="App.simulateLookup()">Search Registry</button>
+      </div>
+      <div class="form-hint">Try: "TCS", "AAACT2727Q", "ENT-2024-00142", or "GreenTech"</div>
+    </div>
+    <div id="lookup-results"></div>
+  </div>
+</div>
+
+<!-- REGISTER ENTITY TAB -->
+<div id="tab-register" class="tab-panel">
+  <div class="card">
+    <div class="card-header"><h2>📝 Register Your Entity & Signatories</h2></div>
+    <div class="stepper">
+      <div class="step active"><div class="step-number">1</div><div class="step-label">Entity Type</div></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-number">2</div><div class="step-label">Verify Documents</div></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-number">3</div><div class="step-label">Add Signatories</div></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-number">4</div><div class="step-label">Verify Identity</div></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-number">5</div><div class="step-label">Set Limits</div></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-number">6</div><div class="step-label">Review & Submit</div></div>
+    </div>
+
+    <div id="reg-step-1" class="reg-step-panel active">
+      <h3 style="margin-bottom:20px;color:var(--gray-800)">What type of entity are you registering?</h3>
+      <div class="entity-types">
+        <div class="entity-type-card" data-type="sole_proprietorship" onclick="App.setEntityType('sole_proprietorship')">
+          <div class="entity-icon">👤</div>
+          <h4>Sole Proprietorship</h4>
+          <p>Single owner, PAN/Udyam registered</p>
+        </div>
+        <div class="entity-type-card" data-type="partnership" onclick="App.setEntityType('partnership')">
+          <div class="entity-icon">🤝</div>
+          <h4>Partnership</h4>
+          <p>Multiple partners, PAN registered</p>
+        </div>
+        <div class="entity-type-card" data-type="llp" onclick="App.setEntityType('llp')">
+          <div class="entity-icon">🏢</div>
+          <h4>Limited Liability Partnership</h4>
+          <p>LLP with MCA registration</p>
+        </div>
+        <div class="entity-type-card" data-type="company" onclick="App.setEntityType('company')">
+          <div class="entity-icon">🏛️</div>
+          <h4>Company</h4>
+          <p>Pvt Ltd / Ltd with MCA CIN</p>
+        </div>
+      </div>
+      <div id="doc-requirements-preview" style="margin-top:24px"></div>
+      <div style="display:flex;justify-content:flex-end;gap:12px;margin-top:24px">
+        <button class="btn btn-primary" id="btn-next-step1" disabled onclick="App.nextRegistrationStep()">Next: Document Verification →</button>
+      </div>
+    </div>
+
+    <div id="reg-step-2" class="reg-step-panel">
+      <h3 style="margin-bottom:20px;color:var(--gray-800)">Verify Your Entity Documents</h3>
+      <div class="info-box">
+        <h4>Entity Locker Integration</h4>
+        <p>We securely fetch your verified documents via OAuth 2.0 + PKCE directly from Entity Locker. No manual uploads needed for government documents.</p>
+      </div>
+      <button class="btn btn-primary" id="btn-fetch-locker" onclick="App.simulateEntityLockerFetch()" style="margin:20px 0">
+        🔐 Fetch Documents from Entity Locker
+      </button>
+      <div id="locker-fetch-status"></div>
+      <div style="margin-top:24px;padding:16px;background:var(--gray-50);border-radius:8px">
+        <h4 style="margin-bottom:12px">Or Upload Supporting Documents</h4>
+        <div class="upload-area">
+          <div class="upload-icon">📤</div>
+          <h4>Drag documents here or click to browse</h4>
+          <p>Board Resolution, Partnership Deed, or other verifiable documents (PDF, PNG, JPG)</p>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;gap:12px;margin-top:24px">
+        <button class="btn btn-ghost" onclick="App.prevRegistrationStep()">← Back</button>
+        <button class="btn btn-primary" onclick="App.nextRegistrationStep()">Next: Add Signatories →</button>
+      </div>
+    </div>
+
+    <div id="reg-step-3" class="reg-step-panel">
+      <h3 style="margin-bottom:20px;color:var(--gray-800)">Add Authorized Signatories</h3>
+      <table style="width:100%;border-collapse:collapse">
+        <thead>
+          <tr style="background:var(--gray-50)">
+            <th style="padding:10px;text-align:left;font-size:12px;font-weight:600;text-transform:uppercase">Name</th>
+            <th style="padding:10px;text-align:left;font-size:12px;font-weight:600;text-transform:uppercase">Role / Designation</th>
+            <th style="padding:10px;text-align:left;font-size:12px;font-weight:600;text-transform:uppercase">Email</th>
+            <th style="padding:10px;text-align:left;font-size:12px;font-weight:600;text-transform:uppercase">Mobile</th>
+            <th style="padding:10px;text-align:center;font-size:12px;font-weight:600;text-transform:uppercase">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--gray-200)">
+            <td style="padding:10px"><input type="text" class="form-control" placeholder="Full name" style="font-size:13px"></td>
+            <td style="padding:10px"><input type="text" class="form-control" placeholder="CEO, CFO, etc" style="font-size:13px"></td>
+            <td style="padding:10px"><input type="email" class="form-control" placeholder="email@company.com" style="font-size:13px"></td>
+            <td style="padding:10px"><input type="tel" class="form-control" placeholder="+91 xxxxx xxxxx" style="font-size:13px"></td>
+            <td style="padding:10px;text-align:center"><button class="btn btn-sm btn-danger">Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="btn btn-outline btn-sm" style="margin-top:12px">+ Add Another Signatory</button>
+      <div style="display:flex;justify-content:space-between;gap:12px;margin-top:24px">
+        <button class="btn btn-ghost" onclick="App.prevRegistrationStep()">← Back</button>
+        <button class="btn btn-primary" onclick="App.nextRegistrationStep()">Next: Verify Identity →</button>
+      </div>
+    </div>
+
+    <div id="reg-step-4" class="reg-step-panel">
+      <h3 style="margin-bottom:20px;color:var(--gray-800)">Verify Signatory Identity</h3>
+      <div class="info-box">
+        <h4>Aadhaar eKYC Verification</h4>
+        <p>Each signatory must be verified via Aadhaar eKYC or official email verification. This ensures the person is who they claim to be.</p>
+      </div>
+      <button class="btn btn-primary" id="btn-aadhaar-ekyc" onclick="App.simulateAadhaarEkyc()">
+        👤 Verify via Aadhaar eKYC
+      </button>
+      <div id="ekyc-status" style="margin-top:16px"></div>
+      <div style="display:flex;justify-content:space-between;gap:12px;margin-top:24px">
+        <button class="btn btn-ghost" onclick="App.prevRegistrationStep()">← Back</button>
+        <button class="btn btn-primary" onclick="App.nextRegistrationStep()">Next: Set Financial Limits →</button>
+      </div>
+    </div>
+
+    <div id="reg-step-5" class="reg-step-panel">
+      <h3 style="margin-bottom:20px;color:var(--gray-800)">Define Financial Limits & Authorizations</h3>
+      <div class="info-box">
+        <h4>Role-Based Authorization Matrix</h4>
+        <p>Define which roles can perform which functions, and up to what financial limit. Set different limits for small-value vs. high-value transactions.</p>
+      </div>
+      <div class="table-wrap role-matrix">
+        <table>
+          <thead>
+            <tr>
+              <th style="min-width:140px">Function</th>
+              <th>CEO</th>
+              <th>CFO</th>
+              <th>Head of Legal</th>
+              <th>VP Treasury</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Authenticate Payment</strong></td>
+              <td><input type="checkbox" class="function-check" checked></td>
+              <td><input type="checkbox" class="function-check" checked></td>
+              <td><input type="checkbox" class="function-check"></td>
+              <td><input type="checkbox" class="function-check" checked></td>
+            </tr>
+            <tr>
+              <td><strong>Open Bank Account</strong></td>
+              <td><input type="checkbox" class="function-check" checked></td>
+              <td><input type="checkbox" class="function-check"></td>
+              <td><input type="checkbox" class="function-check"></td>
+              <td><input type="checkbox" class="function-check"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h4 style="margin-top:24px;margin-bottom:12px">Financial Limits (per role, per transaction)</h4>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px">
+        <div class="form-group">
+          <label>CEO</label>
+          <div class="limit-input"><span>₹</span><input type="number" placeholder="Unlimited"></div>
+        </div>
+        <div class="form-group">
+          <label>CFO</label>
+          <div class="limit-input"><span>₹</span><input type="number" placeholder="5,00,00,000" value="50000000"></div>
+        </div>
+        <div class="form-group">
+          <label>Head of Legal</label>
+          <div class="limit-input"><span>₹</span><input type="number" placeholder="1,00,00,000" value="10000000"></div>
+        </div>
+        <div class="form-group">
+          <label>VP Treasury</label>
+          <div class="limit-input"><span>₹</span><input type="number" placeholder="2,00,00,000" value="20000000"></div>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;gap:12px;margin-top:24px">
+        <button class="btn btn-ghost" onclick="App.prevRegistrationStep()">← Back</button>
+        <button class="btn btn-primary" onclick="App.nextRegistrationStep()">Next: Review & Submit →</button>
+      </div>
+    </div>
+
+    <div id="reg-step-6" class="reg-step-panel">
+      <h3 style="margin-bottom:20px;color:var(--gray-800)">Review & Submit Registration</h3>
+      <div class="alert alert-info">
+        <span>ℹ️</span>
+        <div><strong>Consent Required:</strong> By submitting, you agree to the data sharing and verification terms.</div>
+      </div>
+      <div class="consent-box">
+        <h4>I understand and agree to:</h4>
+        <div class="consent-item"><input type="checkbox" checked><span>Entity documents will be fetched and stored via Entity Locker OAuth 2.0 connection</span></div>
+        <div class="consent-item"><input type="checkbox" checked><span>Signatory identities will be verified via Aadhaar eKYC</span></div>
+        <div class="consent-item"><input type="checkbox" checked><span>This registry will be publicly searchable (only entity name and authorized functions visible)</span></div>
+        <div class="consent-item"><input type="checkbox" checked><span>Authorization data will be shared with external parties via API upon request</span></div>
+        <div class="consent-item"><input type="checkbox" checked><span>I have authority to register this entity and its signatories</span></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;gap:12px;margin-top:24px">
+        <button class="btn btn-ghost" onclick="App.prevRegistrationStep()">← Back</button>
+        <button class="btn btn-success btn-lg" onclick="alert('Registration submitted!')">✓ Submit Registration</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MANAGE SIGNATORIES TAB -->
+<div id="tab-manage" class="tab-panel">
+  <div class="card">
+    <div class="card-header"><h3>My Registered Entities & Signatories</h3></div>
+    <div style="margin-bottom:24px">
+      <p style="font-size:14px;color:var(--gray-600);margin-bottom:16px"><strong>GreenTech Solutions Pvt Ltd</strong> (ENT-2025-01455) — Company</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Signatory</th>
+              <th>Role</th>
+              <th>Identity Status</th>
+              <th>Authorized Functions</th>
+              <th>Limit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Anita Desai</strong></td>
+              <td>Managing Director</td>
+              <td><span class="badge badge-success">✓ Aadhaar eKYC</span></td>
+              <td>Sign Agreement, Open Account, Auth Payment</td>
+              <td>Unlimited</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DESIGN DECISIONS TAB -->
+<div id="tab-decisions" class="tab-panel">
+  <div class="card">
+    <div class="card-header"><h2>🤔 Key Design Decisions & Alternatives</h2></div>
+    <p style="margin-bottom:24px;color:var(--gray-600)">Architectural choices that make this registry work for all of India's entity types.</p>
+
+    <div class="decision-card">
+      <div class="decision-header">
+        <h3>🔐 Identity Verification: Aadhaar eKYC + Email</h3>
+        <div class="decision-toggle">▼</div>
+      </div>
+      <div class="decision-body">
+        <div class="decision-chosen">
+          <h4>✓ CHOSEN: Aadhaar eKYC for Signatories</h4>
+          <p>Verified via Aadhaar eKYC (photo, biometric, OTP) ensures they are who they claim. Balances security with accessibility.</p>
+        </div>
+        <div class="decision-alt">
+          <h4>Alternative: Bank Certificates Only</h4>
+          <p>Simpler but misses entities not yet opened bank accounts. Excludes MSMEs and startups.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="decision-card">
+      <div class="decision-header">
+        <h3>📄 Document Source: Entity Locker OAuth 2.0 + PKCE</h3>
+        <div class="decision-toggle">▼</div>
+      </div>
+      <div class="decision-body">
+        <div class="decision-chosen">
+          <h4>✓ CHOSEN: Fetch from Entity Locker via OAuth 2.0 + PKCE</h4>
+          <p>Securely retrieve verified documents (PAN, CIN, MCA, Udyam). Government-backed, already verified, reduces fraud risk.</p>
+        </div>
+        <div class="decision-alt">
+          <h4>Alternative: Manual Upload Only</h4>
+          <p>Requires manual verification of every document. Slow and fraud-prone at scale.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="decision-card">
+      <div class="decision-header">
+        <h3>💼 Authorization Model: Role-to-Function Matrix</h3>
+        <div class="decision-toggle">▼</div>
+      </div>
+      <div class="decision-body">
+        <div class="decision-chosen">
+          <h4>✓ CHOSEN: Flexible Role-to-Function Mapping</h4>
+          <p>Map roles to functions with per-entity customization. Handles large companies (distributed authority), SMEs (micromanaged), and sole proprietors (centralized) with same system.</p>
+        </div>
+        <div class="decision-alt">
+          <h4>Alternative: Fixed Role Set</h4>
+          <p>Too rigid. Misses India's unique roles: Managing Partner, Karta (HUF), Proprietor, etc.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="decision-card">
+      <div class="decision-header">
+        <h3>💰 Financial Limits: Per-Transaction + Tiers</h3>
+        <div class="decision-toggle">▼</div>
+      </div>
+      <div class="decision-body">
+        <div class="decision-chosen">
+          <h4>✓ CHOSEN: Per-Transaction Limits with Small/High Value Tiers</h4>
+          <p>Each role has per-transaction limit. Define "small-value" and "high-value" thresholds with different auth requirements. Matches bank practice.</p>
+        </div>
+        <div class="decision-alt">
+          <h4>Alternative: Daily/Monthly Aggregate</h4>
+          <p>Harder to implement. Requires state tracking. Not how banks operate.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="decision-card">
+      <div class="decision-header">
+        <h3>🔗 Integration: REST API + Webhooks</h3>
+        <div class="decision-toggle">▼</div>
+      </div>
+      <div class="decision-body">
+        <div class="decision-chosen">
+          <h4>✓ CHOSEN: REST API + Event Webhooks</h4>
+          <p>Query registry via REST for verification. Webhooks emit authority changes. Synchronous + asynchronous for flexibility.</p>
+        </div>
+        <div class="decision-alt">
+          <h4>Alternative: Event-Driven Only</h4>
+          <p>Good for real-time but no fallback for one-off queries. Can miss events if consumer down.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DEMO FLOWS TAB -->
+<div id="tab-demo" class="tab-panel">
+  <div class="card">
+    <div class="card-header"><h2>📱 See It In Action: Demo Flows</h2></div>
+    <p style="color:var(--gray-600);margin-bottom:20px">Watch how different parties use this registry. Click through each step.</p>
+
+    <div class="demo-tabs">
+      <div class="demo-tab active" data-demo="bank">🏦 Bank: Open Account</div>
+      <div class="demo-tab" data-demo="upi">💳 UPI: Payment Auth</div>
+      <div class="demo-tab" data-demo="undertaking">📋 Undertaking Sign</div>
+    </div>
+
+    <!-- Bank Account Opening Flow -->
+    <div id="demo-bank" class="demo-panel active">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+        <div>
+          <h4 style="margin-bottom:12px;color:var(--gray-800)">Bank's Process Flow</h4>
+          <div class="timeline">
+            <div class="timeline-item active">
+              <h4>1. Customer Initiates Account Opening</h4>
+              <p>GreenTech Solutions wants to open a current account</p>
+            </div>
+            <div class="timeline-item">
+              <h4>2. Bank Requests Registry Verification</h4>
+              <p>Is the person signing authorized?</p>
+            </div>
+            <div class="timeline-item">
+              <h4>3. Registry Returns Authority</h4>
+              <p>Anita Desai (MD) is authorized. Aadhaar verified.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>4. Bank Opens Account</h4>
+              <p>Authority verified. Account activated instantly.</p>
+            </div>
+          </div>
+        </div>
+        <div class="demo-container">
+          <div class="demo-phone">
+            <div class="demo-phone-header"><span>🏦</span><h4>Bank System</h4></div>
+            <div class="demo-phone-body">
+              <div class="demo-flow-step active">
+                <h4 style="font-size:14px;color:var(--gray-800);margin-bottom:12px">Customer Details</h4>
+                <div style="background:var(--gray-50);padding:12px;border-radius:6px;font-size:13px;margin-bottom:12px">
+                  <div><strong>Entity:</strong> GreenTech Solutions Pvt Ltd</div>
+                  <div><strong>Signatory:</strong> Anita Desai</div>
+                  <div><strong>Function:</strong> Open Account</div>
+                </div>
+                <button class="btn btn-primary btn-sm" onclick="App.advanceDemoStep('bank')">Verify Authority →</button>
+              </div>
+              <div class="demo-flow-step">
+                <div id="bank-registry-status">Querying registry...</div>
+                <button class="btn btn-primary btn-sm" onclick="App.advanceDemoStep('bank')" style="margin-top:12px">Continue →</button>
+              </div>
+              <div class="demo-flow-step">
+                <h4 style="font-size:14px;color:var(--success);margin-bottom:12px">✓ Account Created</h4>
+                <div style="background:var(--success-light);padding:12px;border-radius:6px;font-size:12px">
+                  <div><strong>Account Number:</strong> 500123456789</div>
+                </div>
+              </div>
+            </div>
+            <div class="demo-phone-footer">Step <span id="bank-step-counter">1</span> of 3</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- UPI Payment Auth Flow -->
+    <div id="demo-upi" class="demo-panel">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+        <div>
+          <h4 style="margin-bottom:12px;color:var(--gray-800)">Fintech's UPI Flow</h4>
+          <div class="timeline">
+            <div class="timeline-item active">
+              <h4>1. Payment Request Received</h4>
+              <p>From: GreenTech | Amount: ₹4,75,000</p>
+            </div>
+            <div class="timeline-item">
+              <h4>2. Query Registry</h4>
+              <p>Verify Vikram Patel's auth for payment</p>
+            </div>
+            <div class="timeline-item">
+              <h4>3. Check Financial Limit</h4>
+              <p>₹4,75,000 &lt; ₹2,00,00,000 ✓</p>
+            </div>
+            <div class="timeline-item">
+              <h4>4. Process Payment</h4>
+              <p>Transaction approved and settled</p>
+            </div>
+          </div>
+        </div>
+        <div class="demo-container">
+          <div class="demo-phone">
+            <div class="demo-phone-header"><span>💳</span><h4>Fintech App</h4></div>
+            <div class="demo-phone-body">
+              <div class="demo-flow-step active">
+                <h4 style="font-size:14px;color:var(--gray-800);margin-bottom:12px">Payment Request</h4>
+                <div style="background:var(--gray-50);padding:12px;border-radius:6px;font-size:13px;margin-bottom:12px">
+                  <div><strong>Payee:</strong> ABC Vendor Ltd</div>
+                  <div><strong>Amount:</strong> ₹4,75,000</div>
+                  <div><strong>Approver:</strong> Vikram Patel</div>
+                </div>
+                <button class="btn btn-primary btn-sm" onclick="App.advanceDemoStep('upi')">Check Authority →</button>
+              </div>
+              <div class="demo-flow-step">
+                <div id="upi-auth-status">Checking authorization...</div>
+                <button class="btn btn-primary btn-sm" onclick="App.advanceDemoStep('upi')" style="margin-top:12px">Continue →</button>
+              </div>
+              <div class="demo-flow-step">
+                <h4 style="font-size:14px;color:var(--success);margin-bottom:12px">✓ Payment Processed</h4>
+                <div style="background:var(--success-light);padding:12px;border-radius:6px;font-size:12px">
+                  <div><strong>Ref:</strong> UPI241031501234567</div>
+                  <div><strong>Status:</strong> Success</div>
+                </div>
+              </div>
+            </div>
+            <div class="demo-phone-footer">Step <span id="upi-step-counter">1</span> of 3</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Undertaking Signing Flow -->
+    <div id="demo-undertaking" class="demo-panel">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+        <div>
+          <h4 style="margin-bottom:12px;color:var(--gray-800)">Regulator's Verification</h4>
+          <div class="timeline">
+            <div class="timeline-item active">
+              <h4>1. Undertaking Submitted</h4>
+              <p>TCS submits compliance undertaking digitally</p>
+            </div>
+            <div class="timeline-item">
+              <h4>2. Verify Authority</h4>
+              <p>Is Pradeep Gaitonde authorized to sign?</p>
+            </div>
+            <div class="timeline-item">
+              <h4>3. Validate Identity</h4>
+              <p>Aadhaar eKYC verification status ✓</p>
+            </div>
+            <div class="timeline-item">
+              <h4>4. Accept Undertaking</h4>
+              <p>Digitally stamped and recorded</p>
+            </div>
+          </div>
+        </div>
+        <div class="demo-container">
+          <div class="demo-phone">
+            <div class="demo-phone-header"><span>📋</span><h4>Regulator Portal</h4></div>
+            <div class="demo-phone-body">
+              <div class="demo-flow-step active">
+                <h4 style="font-size:14px;color:var(--gray-800);margin-bottom:12px">Undertaking Submission</h4>
+                <div style="background:var(--gray-50);padding:12px;border-radius:6px;font-size:13px;margin-bottom:12px">
+                  <div><strong>From:</strong> Tata Consultancy Services</div>
+                  <div><strong>Type:</strong> Compliance Undertaking</div>
+                  <div><strong>Signed By:</strong> Pradeep M. Gaitonde</div>
+                </div>
+                <button class="btn btn-primary btn-sm" onclick="App.advanceDemoStep('undertaking')">Verify Signatory →</button>
+              </div>
+              <div class="demo-flow-step">
+                <div id="undertaking-auth-status">Verifying signatory...</div>
+                <button class="btn btn-primary btn-sm" onclick="App.advanceDemoStep('undertaking')" style="margin-top:12px">Continue →</button>
+              </div>
+              <div class="demo-flow-step">
+                <h4 style="font-size:14px;color:var(--success);margin-bottom:12px">✓ Undertaking Recorded</h4>
+                <div style="background:var(--success-light);padding:12px;border-radius:6px;font-size:12px">
+                  <div><strong>Filing ID:</strong> REG/2025/456789</div>
+                  <div><strong>Status:</strong> Accepted</div>
+                </div>
+              </div>
+            </div>
+            <div class="demo-phone-footer">Step <span id="undertaking-step-counter">1</span> of 3</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INTEGRATION & API TAB -->
+<div id="tab-integration" class="tab-panel">
+  <div class="card">
+    <div class="card-header"><h2>🔗 Integration Guide & API Reference</h2></div>
+
+    <h3 style="margin-top:24px;margin-bottom:12px;color:var(--gray-800)">Authentication: OAuth 2.0 + PKCE</h3>
+    <div style="background:var(--gray-50);padding:16px;border-radius:8px;margin-bottom:20px;font-family:monospace;font-size:12px;overflow-x:auto">
+      <div><span style="color:var(--primary)">POST</span> /oauth2/authorize</div>
+      <div style="margin-top:8px;color:var(--gray-600)">Parameters: response_type, client_id, code_challenge (SHA256)</div>
+    </div>
+
+    <h3 style="margin-bottom:12px;color:var(--gray-800)">API Endpoints</h3>
+    <div style="display:grid;gap:16px">
+      <div style="border:1px solid var(--gray-200);border-radius:8px;padding:16px">
+        <div style="display:flex;gap:8px;margin-bottom:8px">
+          <span class="badge badge-info">GET</span>
+          <code style="font-size:12px;color:var(--primary)">/api/v1/entities/:entityId</code>
+        </div>
+        <p style="font-size:13px;color:var(--gray-600)">Retrieve entity details and authorized signatories</p>
+      </div>
+      <div style="border:1px solid var(--gray-200);border-radius:8px;padding:16px">
+        <div style="display:flex;gap:8px;margin-bottom:8px">
+          <span class="badge" style="background:var(--success-light);color:#276749">POST</span>
+          <code style="font-size:12px;color:var(--primary)">/api/v1/verify-authority</code>
+        </div>
+        <p style="font-size:13px;color:var(--gray-600)">Verify if a person can perform a function at an entity</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:24px;margin-bottom:12px;color:var(--gray-800)">Security & Compliance</h3>
+    <div style="display:grid;gap:12px">
+      <div style="border-left:4px solid var(--success);padding:12px;background:var(--success-light);border-radius:4px;font-size:13px">
+        <strong>🔒 Encryption:</strong> TLS 1.3 in transit. Sensitive fields encrypted at rest.
+      </div>
+      <div style="border-left:4px solid var(--success);padding:12px;background:var(--success-light);border-radius:4px;font-size:13px">
+        <strong>🔐 Authentication:</strong> OAuth 2.0 with PKCE for user flows. API key + HMAC for server-to-server.
+      </div>
+      <div style="border-left:4px solid var(--success);padding:12px;background:var(--success-light);border-radius:4px;font-size:13px">
+        <strong>⚖️ Compliance:</strong> GDPR-ready, DPDP Act compliant, audit logging for sensitive access.
+      </div>
+      <div style="border-left:4px solid var(--success);padding:12px;background:var(--success-light);border-radius:4px;font-size:13px">
+        <strong>🛡️ Fraud Prevention:</strong> Real-time query with 5-min cache. Immediate invalidation on changes.
+      </div>
+    </div>
+
+    <h3 style="margin-top:24px;margin-bottom:12px;color:var(--gray-800)">Entity Locker Integration</h3>
+    <div class="info-box">
+      <h4>OAuth 2.0 + PKCE for Document Fetch</h4>
+      <p>Uses Entity Locker Requester API (v1, Oct 2024) to fetch verified documents: PAN, MCA, Udyam, GST records with HMAC integrity verification (SHA256).</p>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <div style="font-size:24px">🏛️</div>
+      <span>
+        <strong>Entity Authorised Signatory Lookup</strong><br>
+        A pro bono initiative by Centre for Digital Public Infrastructure
+      </span>
+    </div>
+    <div class="footer-links">
+      <a href="https://cdpi.dev" target="_blank">CDPI.dev</a>
+      <a href="#">API Docs</a>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
+
